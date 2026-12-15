@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Valentín Trevisiol Montiel</title>
+	<link rel="icon" href="../assets/img/favicon.ico" type="image/x-icon">
+
+	<!-- Si JavaScript está desactivado, se muestra la página igual -->
+	<noscript><style>html:not(.lang-ready) body { visibility: visible; }</style></noscript>
+
+	<link rel="stylesheet" href="../assets/css/style.css">
+	<link rel="stylesheet" href="../assets/css/nav.css">
+	<link rel="stylesheet" href="../assets/css/role.css">
+	<link rel="stylesheet" href="../assets/css/dark.css">
+</head>
+
+<body class="role-page" data-root="../" data-role="musico">
+	<!-- BARRA DE NAVEGACIÓN (la construye assets/js/nav.js) -->
+	<nav class="navbar" id="navbar"></nav>
+
+	<main class="main-content">
+		<header class="role-hero">
+			<h1 id="role-title" data-i18n="roleLoading">Cargando…</h1>
+			<p id="role-description"></p>
+		</header>
+
+		<div id="role-sections"></div>
+	</main>
+
+	<!-- SCRIPTS (el orden importa) -->
+	<script src="../assets/js/config.js" defer></script>
+	<script src="../assets/js/nav.js" defer></script>
+	<script src="../assets/js/i18n.js" defer></script>
+	<script src="../assets/js/theme.js" defer></script>
+	<script src="../assets/js/role.js" defer></script>
+	<script src="../assets/js/visits.js" defer></script>
+</body>
+</html>

@@ -1,95 +1,67 @@
-//form.js
-const form = document.querySelector("form");
-const statusDiv = document.getElementById("form-status");
+// form.js
+// Formulario de contacto
 
-form.addEventListener("submit", async function (e) {
-  e.preventDefault();
-  //Honeypot check
-  const honeypot = form.querySelector('input[name="website"]');
-  if (honeypot.value) {
-	  console.warn("Bot detected");
-	  return;
-	  }
+(function () {
+	const form = document.getElementById("contact-form");
+	if (!form) return;
 
-  const lang = localStorage.getItem("language") || "es";
-  const texts = await fetch(`data/${lang}.json`).then(r => r.json());
+	const statusDiv = document.getElementById("form-status");
+	const submitBtn = document.getElementById("submit-btn");
+	const spinner = submitBtn.querySelector(".spinner");
 
-  const nameInput = form.querySelector('input[name="name"]');
-  const messageInput = form.querySelector('textarea[name="message"]');
-  const submitBtn = document.getElementById("submit-btn");
-  const spinner = submitBtn.querySelector(".spinner");
+	const t = key => (window.i18n ? window.i18n.t(key) : key);
 
-  // Limpiar estados anteriores
-  statusDiv.textContent = "";
-  statusDiv.classList.remove("success", "error");
-  form.querySelectorAll(".input-error").forEach(el =>
-    el.classList.remove("input-error")
-  );
+	function clearStatus() {
+		statusDiv.textContent = "";
+		statusDiv.classList.remove("success", "error");
+	}
 
-function showError(input, message) {
-  statusDiv.textContent = message;
-  statusDiv.classList.add("error");
-  input.classList.add("input-error");
+	function showMessage(message, type, input) {
+		statusDiv.textContent = message;
+		statusDiv.classList.add(type);
 
-  // quitar efecto shake
-  setTimeout(() => {
-    input.classList.remove("input-error");
-  }, 500);
+		if (input) {
+			input.classList.add("input-error");
+			setTimeout(() => input.classList.remove("input-error"), 500);
+		}
+		setTimeout(clearStatus, 5000);
+	}
 
-  // borrar mensaje después de 5 segundos
-  setTimeout(() => {
-    statusDiv.textContent = "";
-    statusDiv.classList.remove("error");
-  }, 5000);
-}
+	form.addEventListener("submit", async e => {
+		e.preventDefault();
 
+		// Anti-spam: el campo oculto debe estar vacío
+		if (form.querySelector('input[name="website"]').value) {
+			console.warn("Bot detected");
+			return;
+		}
 
+		const nameInput = form.querySelector('input[name="name"]');
+		const messageInput = form.querySelector('textarea[name="message"]');
 
-  // Validaciones
-  if (!nameInput.value.trim()) {
-    showError(nameInput, texts.requiredField);
-    return;
-  }
+		clearStatus();
 
-  if (!messageInput.value.trim()) {
-    showError(messageInput, texts.requiredField);
-    return;
-  }
+		if (!nameInput.value.trim()) return showMessage(t("requiredField"), "error", nameInput);
+		if (!messageInput.value.trim()) return showMessage(t("requiredField"), "error", messageInput);
 
-	submitBtn.disabled = true;
-	spinner.classList.add("active");
+		submitBtn.disabled = true;
+		spinner.classList.add("active");
 
-  // Envío
-  const formData = new FormData(form);
+		try {
+			const response = await fetch(form.action, { method: "POST", body: new FormData(form) });
 
-try {
-  const response = await fetch(form.action, {
-    method: "POST",
-    body: formData
-  });
-
-  if (response.ok) {
-    statusDiv.textContent = texts.formSuccess;
-    statusDiv.classList.add("success");
-    form.reset();
-
-    setTimeout(() => {
-      statusDiv.textContent = "";
-      statusDiv.classList.remove("success");
-    }, 5000); // ahora dura 5 segundos
-  } else {
-    statusDiv.textContent = "Error sending message.";
-    statusDiv.classList.add("error");
-  }
-
-} catch (error) {
-  console.error("Submission error:", error);
-  statusDiv.textContent = "Network error.";
-  statusDiv.classList.add("error");
-
-} finally {
-  // SIEMPRE se ejecuta
-  submitBtn.disabled = false;
-  spinner.classList.remove("active");
-}
-});
+			if (response.ok) {
+				form.reset();
+				showMessage(t("formSuccess"), "success");
+			} else {
+				showMessage(t("formSendError"), "error");
+			}
+		} catch (error) {
+			console.error("Submission error:", error);
+			showMessage(t("formNetworkError"), "error");
+		} finally {
+			submitBtn.disabled = false;
+			spinner.classList.remove("active");
+		}
+	});
+})();

@@ -1,0 +1,125 @@
+{
+	"descripcion": {
+		"es": "",
+		"en": ""
+	},
+	"contenido": [
+		{ 
+			"url": "assets/img/roles/actor/1.jpg", 
+			"titulo": { 
+				"es": "Regalo de mi amigo Christian", 
+				"en": "A gift from my friend Christian",
+				"de": "Geschenk von meinem Freund Christian",
+				"fr": "Cadeau de mon ami Christian",
+				"il": "מתנה מחברי כריסטיאן",
+				"it": "Un regalo dal mio amico Christian",
+				"pt": "Presente do meu amigo Christian",
+				"jp": "友人クリスチャンからの贈り物"
+			} 
+		},
+		{ 
+			"url": "assets/img/roles/actor/2.jpg", 
+			"titulo": { 
+				"es": "Regalo de mi amigo Christian 2", 
+				"en": "A gift from my friend Christian 2",
+				"de": "Geschenk von meinem Freund Christian 2",
+				"fr": "Cadeau de mon ami Christian 2",
+				"il": "2 מתנה מחברי כריסטיאן",
+				"it": "Un regalo dal mio amico Christian 2",
+				"pt": "Presente do meu amigo Christian 2",
+				"jp": "友人クリスチャンからの贈り物2" 
+			} 
+		},
+		{ 
+			"url": "assets/img/roles/actor/3.jpg", 
+			"titulo": { 
+				"es": "Foto en la casa de mis padres", 
+				"en": "Photo at my parents' house",
+				"de": "Foto im Haus meiner Eltern",
+				"fr": "Photo chez mes parents",
+				"il": "תמונה בבית ההורים שלי",
+				"it": "Foto a casa dei miei genitori",
+				"pt": "Foto na casa dos meus pais",
+				"jp": "実家での写真"
+			} 
+		},
+		{ 
+			"url": "assets/img/roles/actor/4.jpg", 
+			"titulo": { 
+				"es": "Foto con la muñeca de mi amiga, que miedo", 
+				"en": "Photo with my friend’s doll—so creepy.",
+				"de": "Foto mit der Puppe meiner Freundin – wie gruselig!",
+				"fr": "Photo avec la poupée de mon amie, quelle peur !",
+				"il": "תמונה עם הבובה של חבר שלי – ממש מצמררת.",
+				"it": "Foto con la bambola di un mio amico: che inquietante.",
+				"pt": "Foto com a boneca da minha amiga, que medo",
+				"jp": "友達の人形と一緒に撮った写真――すごく不気味。"
+			} 
+		},
+		{ 
+			"url": "assets/img/roles/actor/5.jpg", 
+			"titulo": { 
+				"es": "En Cochabamba", 
+				"en": "In Cochabamba",
+				"de": "In Cochabamba",
+				"fr": "À Cochabamba",
+				"il": "בקוכבמבה",
+				"it": "A Cochabamba",
+				"pt": "Em Cochabamba",
+				"jp": "コチャバンバにて"
+			} 
+		},
+		{ 
+			"url": "assets/img/roles/actor/6.jpg", 
+			"titulo": { 
+				"es": "Hay que portarsebien sino...", 
+				"en": "You have to behave yourself, otherwise...",
+				"de": "Man muss sich brav verhalten, sonst...",
+				"fr": "Il faut bien se comporter, sinon...",
+				"il": "אתה צריך להתנהג יפה, אחרת...",
+				"it": "Devi comportarti bene, altrimenti...",
+				"pt": "É preciso se comportar bem, senão...",
+				"jp": "ちゃんとしていないと……。"
+			} 
+		},
+		{ 
+			"url": "assets/img/roles/actor/7.jpg", 
+			"titulo": { 
+				"es": "Para un casting", 
+				"en": "For an audition",
+				"de": "Für ein Vorsprechen",
+				"fr": "Pour une audition",
+				"il": "עבור אודישן",
+				"it": "Per un'audizione",
+				"pt": "Para um teste",
+				"jp": "オーディションに向けて"
+			} 
+		},
+		{ 
+			"url": "assets/img/roles/actor/8.jpg", 
+			"titulo": { 
+				"es": "Para un casting 2", 
+				"en": "For an audition 2",
+				"de": "Für ein Vorsprechen 2",
+				"fr": "Pour une audition 2",
+				"il": "2 עבור אודישן",
+				"it": "Per un'audizione 2",
+				"pt": "Para um teste 2",
+				"jp": "オーディションに向けて 2"
+			} 
+		},
+		{
+			"url": "https://www.instagram.com/reel/DFfalh3Mdwq/?dmpr=d3RwcThsNW84eTc2",
+			"titulo": {
+				"es": "Publicidad para cuadernos Lider", 
+				"en": "Advertising for 'Lider' notebooks",
+				"de": "Werbung für „Lider“-Hefte",
+				"fr": "Publicité pour les cahiers « Lider »",
+				"il": "'לידר' פרסום למחברות",
+				"it": "Pubblicità per i quaderni 'Lider'",
+				"pt": "Publicidade para cadernos 'Lider'",
+				"jp": "「Lider」ノートの広告"
+			}
+		}
+	]
+}

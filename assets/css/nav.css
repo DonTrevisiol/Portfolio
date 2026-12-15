@@ -1,110 +1,322 @@
 /*	nav.css	*/
-
-/* NAVBAR */
+/* Barra de navegación, menú de roles y selector de idioma */
 
 .navbar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  
-  background-color: #ffffff;
-  border-bottom: 1px solid #ddd;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-  
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  
-  padding: 10px 30px;
-  
-  z-index: 1000;
-  
-  will-change: transform;
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+	direction: ltr; /* la barra no se espeja en hebreo: casa a la izquierda, botones a la derecha */
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 8px 16px;
+	background-color: var(--surface);
+	border-bottom: 1px solid var(--line);
+	box-shadow: 0 2px 6px var(--nav-shadow);
 }
 
-.nav-name {
-  font-weight: bold;
-  color: #1f3c88;
-  text-decoration: none;
+.nav-left {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	min-width: 0;
 }
 
 .nav-right {
 	display: flex;
 	align-items: center;
+	gap: 6px;
+	flex-shrink: 0;
 }
 
-.nav-right button,
-.nav-right a {
-  margin-left: 12px;
-  background: none;
-  border: none;
-  cursor: pointer;
-  font-size: 18px; /*Este es el tamaño del botón Descargar CV*/
-  text-decoration: none;
-  color: #333;
+/* ===== Botón de casa ===== */
+.nav-home {
+	display: inline-flex;
+	align-items: center;
+	padding: 6px;
+	color: var(--heading);
+	line-height: 0;
+	border-radius: 8px;
 }
 
-.nav-right #moon-sun-icon {
-	font-size: 22px;
+.nav-home svg {
+	width: 28px;
+	height: 28px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
 }
 
-.nav-right a.btn-cv {
-  border: 1px solid #1f3c88;
-  padding: 5px 10px;
-  border-radius: 4px;
+/* ===== Nombre (abre el menú de roles) ===== */
+.roles-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-width: 0;
+	padding: 6px 4px;
+	font: inherit;
+	color: var(--heading);
+	text-align: start;
+	background: none;
+	border: none;
 }
 
-.nav-right a.btn-cv:hover {
-  background-color: #1f3c88;
-  color: white;
+.nav-name {
+	font-size: 1.1rem;
+	font-weight: bold;
+	line-height: 1.15;
 }
 
-/* LANGUAGE DROPDOWN */
-.lang-option-disabled {
-	opacity: 0.4;
-	cursor: not-allowed;	
+.roles-caret {
+	font-size: 0.85rem;
+	transition: transform 0.2s ease;
 }
-.lang-option {
+
+.roles-toggle[aria-expanded="true"] .roles-caret {
+	transform: rotate(180deg);
+}
+
+/* ===== Botones de la derecha ===== */
+.icon-btn,
+.lang-btn {
+	display: inline-flex;
 	align-items: center;
 	gap: 8px;
-}
-.lang-selector img{
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-}
-
-#current-lang {
-  font-size: 22px;
+	min-height: 40px;
+	padding: 4px 8px;
+	font: inherit;
+	color: var(--text);
+	background: none;
+	border: none;
+	border-radius: 8px;
 }
 
-/* menú oculto */
+.icon-btn {
+	justify-content: center;
+	min-width: 40px;
+	font-size: 1.4rem;
+}
+
+.lang-btn {
+	font-size: 1.05rem;
+}
+
+.nav-home:hover,
+.icon-btn:hover,
+.lang-btn:hover {
+	background-color: var(--hover-bg);
+}
+
+.flag {
+	display: block;
+	width: 26px;
+	height: auto;
+	border-radius: 100px;
+}
+
+.btn-cv {
+	display: inline-flex;
+	align-items: center;
+	min-height: 40px;
+	padding: 4px 12px;
+	font-size: 1.05rem;
+	color: var(--text);
+	text-decoration: none;
+	border: 1px solid var(--heading);
+	border-radius: 6px;
+	transition: transform 0.1s ease;
+}
+
+.btn-cv:hover {
+	color: var(--surface);
+	background-color: var(--heading);
+	transform: translateY(-2px);
+}
+
+.cv-short {
+	display: none;
+}
+
+/* ===== Selector de idioma ===== */
+.lang-selector {
+	position: relative;
+}
+
 .lang-menu {
-  position: absolute;
-  top: 100%;
-  left: 80%;
-  transform: translateX(-50%);
-  margin-top: 8px;
-  background-color: #ffffff;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-  display: none;
-  flex-direction: column;
-  min-width: 140px;
-  z-index: 2000;
+	display: none;
+	position: absolute;
+	top: calc(100% + 8px);
+	right: 0;
+	z-index: 2000;
+	width: max-content;
+	min-width: 170px;
+	max-width: calc(100vw - 20px);
+	max-height: calc(100vh - 90px);
+	overflow-y: auto;
+	padding: 6px;
+	background-color: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
-.lang-menu button {
-  background: none;
-  border: none;
-  padding: 10px;
-  cursor: pointer;
-  font-size: 14px;
+.lang-menu.open {
+	display: block;
 }
 
-.lang-menu button:hover {
-  background-color: #f2f2f2;
+.lang-option {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	width: 100%;
+	min-height: 44px;
+	padding: 8px 12px;
+	font: inherit;
+	font-size: 1rem;
+	color: var(--text);
+	text-align: start;
+	background: none;
+	border: none;
+	border-radius: 6px;
 }
 
+.lang-option:hover:not(:disabled),
+.lang-option[aria-current="true"] {
+	background-color: var(--hover-bg);
+}
+
+/* Idiomas todavía no disponibles */
+.lang-option:disabled {
+	opacity: 0.4;
+}
+
+.lang-option[aria-current="true"] {
+	font-weight: bold;
+}
+
+/* ===== Menú de roles ("En lo que me quiero convertir") ===== */
+.roles-menu {
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 16px;
+	z-index: 2000;
+	width: max-content;
+	min-width: 260px;
+	max-width: calc(100vw - 20px);
+	max-height: calc(100vh - 90px);
+	margin-top: 6px;
+	padding: 8px;
+	overflow-y: auto;
+	text-align: start;
+	background-color: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.roles-menu.open {
+	display: block;
+}
+
+.roles-menu-title {
+	padding: 8px 12px 6px;
+	font-size: 0.95rem;
+	font-weight: bold;
+	color: var(--accent);
+}
+
+.roles-menu a {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-height: 44px;
+	padding: 8px 12px;
+	font-size: 1.05rem;
+	color: var(--text);
+	text-decoration: none;
+	border-radius: 6px;
+}
+
+.roles-menu a:hover,
+.roles-menu a[aria-current="page"] {
+	background-color: var(--hover-bg);
+}
+
+.roles-menu a[aria-current="page"] {
+	font-weight: bold;
+}
+
+/* ===== Celulares ===== */
+@media (max-width: 600px) {
+	.navbar {
+		gap: 6px;
+		padding: 6px 10px;
+	}
+
+	.nav-name {
+		font-size: 0.95rem;
+	}
+
+	.lang-btn {
+		padding: 4px 6px;
+	}
+
+	.lang-name,
+	.cv-full {
+		display: none;
+	}
+
+	.cv-short {
+		display: inline;
+	}
+
+	.btn-cv {
+		padding: 4px 10px;
+	}
+
+	.roles-menu {
+		left: 10px;
+		right: 10px;
+		width: auto;
+		min-width: 0;
+		max-width: none;
+	}
+}
+/* Los textos dentro de los menús sí siguen la dirección del idioma (hebreo: derecha a izquierda) */
+html[dir="rtl"] .roles-menu,
+html[dir="rtl"] .lang-menu {
+	direction: rtl;
+}
+
+/* ===== Celulares muy angostos (320 px) ===== */
+@media (max-width: 380px) {
+	.nav-left {
+		gap: 2px;
+	}
+
+	.nav-home {
+		padding: 4px;
+	}
+
+	.nav-home svg {
+		width: 24px;
+		height: 24px;
+	}
+
+	.nav-name {
+		font-size: 0.85rem;
+	}
+
+	.icon-btn {
+		min-width: 36px;
+		font-size: 1.25rem;
+	}
+
+	.btn-cv {
+		padding: 4px 8px;
+	}
+}

@@ -1,0 +1,26 @@
+//example.json
+{
+	"descripcion": {
+		"es": "Mi camino en la actuación.",
+		"en": "My path in acting."
+	},
+	"contenido": [
+		"assets/img/roles/actor/foto1.jpg",
+		{ "url": "assets/img/roles/actor/foto2.jpg", "titulo": { "es": "Mi primera obra", "en": "My first play" } },
+
+		"https://www.youtube.com/watch?v=ID_DEL_VIDEO",
+		{ "url": "https://www.tiktok.com/@usuario/video/7234567890123456789", "titulo": { "es": "Escena", "en": "Scene" } },
+
+		"https://docs.google.com/document/d/ID_DEL_DOC/edit?usp=drive_link",
+		{ "url": "assets/pdf/diploma.pdf", "titulo": { "es": "Diploma de teatro", "en": "Theater diploma" } },
+
+		{
+			"titulo": { "es": "Mi primera vez en escena", "en": "My first time on stage" },
+			"fecha": "2026",
+			"texto": {
+				"es": "Estaba muy nervioso…\nPero salió bien.",
+				"en": "I was very nervous…\nBut it went well."
+			}
+		}
+	]
+}

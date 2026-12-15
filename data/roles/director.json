@@ -1,0 +1,36 @@
+{
+	"descripcion": {
+		"es": "",
+		"en": ""
+	},
+	"contenido": [
+		{
+			"_Video": 1,
+			"url": "https://youtu.be/dXfK5xrpxaY",
+			"titulo": {
+				"es": "Ejercicio curricular videominuto: Pecados ciegos",
+				"en": "One-minute video curricular exercise: Pecados ciegos",
+				"de": "Lehrplanmäßige Übung Videominute: Pecados ciegos",
+				"fr": "Exercice pédagogique « vidéo-minute » : Pecados ciegos",
+				"it": "Esercizio curricolare: video di un minuto 'Pecados ciegos'",
+				"il": "Pecados ciegos :תרגיל לימודי המבוסס על סרטון באורך דקה",
+				"pt": "Exercício curricular de videominuto: Pecados ciegos",
+				"jp": "1分間の動画を活用した学習課題： Pecados ciegos"
+			}},
+			{
+			"_Video": 2,
+			"url": "https://youtu.be/XuFVMI7wAmk",
+			"titulo": {
+				"es": "Cortometraje: Nuestro reflejo",
+				"en": "Short film: Nuestro reflejo",
+				"de": "Kurzfilm: Nuestro reflejo",
+				"fr": "Court-métrage: Nuestro reflejo",
+				"it": "Cortometraggio: Nuestro reflejo",
+				"il": "Nuestro Reflejo :סרט קצר",
+				"pt": "Curta-metragem: Nuestro reflejo",
+				"jp": "短編映画: Nuestro reflejo"
+			}
+		}
+	]
+	
+}

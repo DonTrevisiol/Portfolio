@@ -1,0 +1,140 @@
+/*	role.css	*/
+/* Páginas de cada rol (roles/*.html) */
+
+.role-hero p {
+	margin: 0 auto 20px;
+}
+
+/* ===== Fotos ===== */
+.gallery {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px;
+}
+
+.gallery figure,
+.videos figure {
+	margin: 0;
+}
+
+.gallery figure {
+	flex: 0 1 150px;
+	min-width: 0;
+}
+
+.gallery img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	border: 2px solid var(--ink);
+}
+
+.gallery figcaption {
+	margin-top: 4px;
+	font-size: 0.85rem;
+}
+
+/* ===== Videos y audio ===== */
+.videos {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 16px;
+}
+
+.videos figure {
+	flex: 1 1 280px;
+	max-width: 420px;
+	min-width: 0;
+}
+
+.videos video,
+.videos iframe {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	background: #000;
+	border: 2px solid var(--ink);
+}
+
+.videos figcaption {
+	margin-top: 4px;
+	font-size: 0.9rem;
+}
+
+/* Videos verticales (TikTok, reels, Shorts) */
+.videos figure.vertical {
+	flex: 0 1 325px;
+	max-width: 325px;
+}
+
+.videos figure.vertical iframe {
+	aspect-ratio: 9 / 16;
+}
+
+.videos figure.tiktok iframe {
+	aspect-ratio: 325 / 738;
+}
+
+/* Instagram (va después de "vertical" para que esta medida tenga prioridad) */
+.videos figure.instagram {
+	flex: 0 1 400px;
+	max-width: 400px;
+}
+
+.videos figure.instagram iframe {
+	aspect-ratio: 400 / 540;
+}
+
+/* Audio: Spotify, SoundCloud, Drive y archivos mp3 */
+.videos figure.spotify iframe,
+.videos figure.soundcloud iframe,
+.videos figure.drive iframe {
+	aspect-ratio: auto;
+	height: var(--h, 152px);
+	background: transparent;
+}
+
+.videos audio {
+	display: block;
+	width: 100%;
+}
+
+/* ===== Anécdotas ===== */
+.anecdote {
+	margin: 16px 0;
+	padding: 4px 16px;
+	text-align: start;
+	border-inline-start: 4px solid var(--accent);
+}
+
+.anecdote h3 {
+	margin: 8px 0 2px;
+}
+
+.anecdote time {
+	font-size: 0.85rem;
+	opacity: 0.7;
+}
+
+.anecdote p {
+	max-width: none;
+	white-space: pre-line;
+}
+
+/* ===== Documentos y enlaces ===== */
+.docs li {
+	margin-bottom: 12px;
+}
+
+.doc-actions {
+	margin-inline-start: 8px;
+	font-size: 0.9rem;
+}
+
+.empty {
+	margin: 0 auto;
+	opacity: 0.7;
+}

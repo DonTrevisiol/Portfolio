@@ -1,23 +1,25 @@
-/*	cert.css	/* 
-
-/* ===== CERTIFICATES ===== */
+/*	cert.css	*/
+/* Certificados (marco caricaturesco) */
 
 .certificate {
-  margin: 60px 0;
-  text-align: center;
+	margin: 50px 0;
+	text-align: center;
 }
 
-/* Marco caricaturesco */
+.certificate:first-of-type {
+	margin-top: 20px;
+}
+
 .frame {
-  display: none;
-  position: relative;
-  margin: 25px auto;
-  padding: 15px;
-  background: #111;
-  border: 4px solid #707070;
-  max-width: 600px;
-  box-shadow: 8px 8px 0 #000;
-  transform: rotate(-1deg);
+	display: none;
+	position: relative;
+	max-width: 600px;
+	margin: 25px auto;
+	padding: 15px;
+	background: #111;
+	border: 4px solid #707070;
+	box-shadow: 8px 8px 0 #000;
+	transform: rotate(-1deg);
 }
 
 .frame.visible {
@@ -25,45 +27,56 @@
 }
 
 .frame img {
-  width: 100%;
-  border: 3px solid #000;
-  display: block;
+	display: block;
+	width: 100%;
+	height: auto;
+	border: 3px solid #000;
 }
 
-/* Clavo simple */
+/* Clavo */
 .nail {
-  position: absolute;
-  top: -14px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 18px;
-  height: 18px;
-  background: #000;
-  border-radius: 50%;
+	position: absolute;
+	top: -14px;
+	left: 50%;
+	width: 18px;
+	height: 18px;
+	background: #000;
+	border-radius: 50%;
+	transform: translateX(-50%);
 }
 
 /* Botones */
 .cert-buttons {
-  margin-top: 10px;
-  display: flex;
-  justify-content: center;
-  gap: 15px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 15px;
+	margin-top: 10px;
 }
 
 .toggle-cert,
 .download-cert {
-  padding: 8px 16px;
-  border: 3px solid #000;
-  background: #fff;
-  font-weight: bold;
-  cursor: url("../cursors/link.cur"), pointer;
-  text-decoration: none;
-  box-shadow: 4px 4px 0 #000;
-  transition: 0.1s ease;
+	padding: 8px 16px;
+	font: inherit;
+	font-weight: bold;
+	color: var(--text);
+	text-decoration: none;
+	background: var(--surface);
+	border: 3px solid var(--ink);
+	box-shadow: 4px 4px 0 var(--ink);
+	transition: transform 0.1s ease, box-shadow 0.1s ease;
 }
 
-.toggle-cert:hover,
-.download-cert:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 6px 6px 0 #000;
+@media (hover: hover) {
+	.toggle-cert:hover,
+	.download-cert:hover {
+		transform: translate(-2px, -2px);
+		box-shadow: 6px 6px 0 var(--ink);
+	}
+}
+
+/* Modo oscuro */
+html.dark-mode .frame {
+	background: #321005;
+	border-color: #4c0000;
 }

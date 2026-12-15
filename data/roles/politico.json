@@ -1,0 +1,35 @@
+{
+	"descripcion": {
+		"es": "",
+		"en": ""
+	},
+	"contenido": [
+		{
+			"_Documento": 1,
+			"url": "https://docs.google.com/document/d/1LRdiPx1eOTzLR-IEmkx00dS1xiv3iMQkRPKf6qzlLLI/edit?usp=drive_link",
+			"titulo": {
+				"es": "Plan para eliminar la injusticia de Bolivia", 
+				"en": "Plan to eliminate injustice in Bolivia",
+				"fr": "Plan pour éliminer l'injustice en Bolivie",
+				"it": "Piano per eliminare l'ingiustizia in Bolivia",
+				"de": "Plan zur Beseitigung der Ungerechtigkeit in Bolivien",
+				"il": "תוכנית למיגור אי-הצדק בבוליביה",
+				"pt": "Plano para eliminar a injustiça na Bolívia",
+				"jp": "ボリビアにおける不正義を解消するための計画" 
+			}},
+		
+		{
+			"_Documento": 2,
+			"url": "https://docs.google.com/document/d/1BOq06ul1npS4wMAzNnAIy5kdhiHJOrigEDkuxIXJGhw/edit?usp=drive_link",
+			"titulo": {
+				"es": "Plan para mejorar el Barrio Jardín infinitamente",
+				"en": "A plan to infinitely improve the Barrio Jardín",
+				"fr": "Plan pour améliorer infiniment le Barrio Jardín",
+				"it": "Piano per migliorare all'infinito il Barrio Jardín",
+				"de": "Plan zur unendlichen Verbesserung des Barrio Jardín",
+				"il": "תוכנית לשיפור אינסופי של שכונת הגן",
+				"pt": "Plano para melhorar infinitamente o Bairro Jardim",
+				"jp": "ガーデン・ネイバーフッドを無限に向上させる計画" 
+			}}
+	]
+}

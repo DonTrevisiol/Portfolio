@@ -1,4 +1,3 @@
-<!-- INDEX.HTML -->
 <!DOCTYPE html>
 <html lang="es">
 <!--
@@ -21,338 +20,259 @@
    Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston,
    MA 02110-1301, USA.
    
-   
 -->
 
 <head>
-	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Valentín Trevisiol Montiel</title>
-	<script 
-	data-goatcounter="https://dontrevisiol.goatcounter.com/count"
-    async src="https://gc.zgo.at/count.js">
-    </script>
+	<meta name="description" content="Valentín Trevisiol Montiel - Recepción hotelera, administración general, servicio al cliente y programación.">
 	<link rel="icon" href="assets/img/favicon.ico" type="image/x-icon">
+
+	<!-- Si JavaScript está desactivado, se muestra la página igual -->
+	<noscript><style>html:not(.lang-ready) body { visibility: visible; }</style></noscript>
+
+	<!-- Estadísticas (GoatCounter) -->
+	<script data-goatcounter="https://dontrevisiol.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+
 	<!-- CSS -->
-	
 	<link rel="stylesheet" href="assets/css/style.css">
 	<link rel="stylesheet" href="assets/css/nav.css">
 	<link rel="stylesheet" href="assets/css/cert.css">
 	<link rel="stylesheet" href="assets/css/form.css">
 	<link rel="stylesheet" href="assets/css/social.css">
 	<link rel="stylesheet" href="assets/css/dark.css">
-	<link rel="stylesheet" href="assets/css/resp.css">
-	
 </head>
 
+<body data-root="">
+	<!-- BARRA DE NAVEGACIÓN (la construye assets/js/nav.js) -->
+	<nav class="navbar" id="navbar"></nav>
 
-<body>
-	<!--		BARRA DE NAVEGACIÓN 		-->
-	<nav class="navbar">
-  <div class="nav-left">
-    <a href="#" data-i18n="navbar" class="nav-name">Barra de navegación</a>
-  </div>
+	<main class="main-content">
 
-  <div class="nav-right">
-    <!-- Idiomas -->
-    <div class="lang-selector">
-		<button id="current-lang" class="icon-btn" title="Idioma">
-			<img class="flag" src="assets/img/flags/es.svg" alt="Español" width="24">
-			<span>Español</span>
-		</button>
-		<div class="lang-menu" id="lang-menu">
-			<button class="lang-option" data-lang="es">
-				<img class="flag" src="assets/img/flags/es.svg" alt="Español">
-				<span>Español</span>
-			</button>
-			<button class="lang-option" data-lang="en">
-				<img class="flag" src="assets/img/flags/us.svg" alt="English">
-				<span>English</span>
-			</button>
-			<button class="lang-option-disabled" data-lang="fr">
-				<img class="flag" src="assets/img/flags/fr.svg" alt="Français">
-				<span>Français</span>
-			</button>
-			<button class="lang-option-disabled" data-lang="it">
-				<img class="flag" src="assets/img/flags/it.svg" alt="Italiano">
-				<span>Italiano</span>
-			</button>
-			<button class="lang-option-disabled" data-lang="pt">
-				<img class="flag" src="assets/img/flags/pt.svg" alt="Português">
-				<span>Português breve</span>
-			</button>
-			<button class="lang-option-disabled" data-lang="de">
-				<img class="flag" src="assets/img/flags/de.svg" alt="Deutsch">
-				<span>Deutsch bald</span>
-			</button>
-			<button class="lang-option-disabled" data-lang="il">
-				<img class="flag" src="assets/img/flags/il.svg" alt="עִברִית">
-				<span>עִברִית בְּקָרוּב</span>
-			</button>
-			<button class="lang-option-disabled" data-lang="jp">
-					<img class="flag" src="assets/img/flags/jp.svg" alt="日本語　すぐ">
-					<span>日本語　すぐ</span>
-			</button>
+		<!-- PRESENTACIÓN -->
+		<h1 data-i18n="name">Valentín Trevisiol Montiel</h1>
+		<h2 data-i18n="role">Recepción Hotelera - Administración general - Servicio al cliente - Programador</h2>
+		<h4 data-i18n="profile">Profesional orientado a la hotelería y recepción, con vocación de servicio, trato cordial y experiencia en atención al huésped. Habilidades de programación y reparación de computadoras.</h4>
+		<img id="profile-picture" src="assets/img/Profile_pictureCV.jpg" alt="Foto de perfil" data-i18n-alt="profilePictureAlt">
+
+		<!-- IDIOMAS -->
+		<section class="section-box" id="languages">
+			<h2 data-i18n="languagesTitle">Idiomas</h2>
+
+		<div class="language">
+			<span data-i18n="langSpanish">Español</span>
+			<div class="bar"><div class="progress" style="width: 100%;"></div></div>
 		</div>
-	</div>
-    <!-- Dark mode -->
-    <button id="moon-sun-icon" title="Modo oscuro">🌙</button>
 
-    <!-- Descargar CV -->
-    <a data-i18n="download" id="download-cv" class="btn-cv" target="_blank">
-      Descargar
-    </a>
+		<div class="language">
+			<span data-i18n="langEnglish">English</span>
+			<div class="bar"><div class="progress" style="width: 63%;"></div></div>
+		</div>
 
-  </div>
-</nav>
+		<div class="language">
+			<span data-i18n="langItalian">Italiano</span>
+			<div class="bar"><div class="progress" style="width: 9%;"></div></div>
+		</div>
 
-<!--		CONTENEDOR		-->
+		<div class="language">
+			<span data-i18n="langPortuguese">Portugués</span>
+			<div class="bar"><div class="progress" style="width: 2%;"></div></div>
+		</div>
 
-<div class="main-content">
+		<div class="language">
+			<span data-i18n="langGerman">Alemán</span>
+			<div class="bar"><div class="progress" style="width: 1%;"></div></div>
+		</div>
 
-	<h1 data-i18n="name">Valentín Trevisiol Montiel</h1>	
-	<h2 data-i18n="role">Recepción Hotelera - Administración general - Servicio al cliente - Programador</h2>
-	<h4 data-i18n="profile">Profesional orientado a la hotelería y recepción, con vocación de servicio, trato cordial y experiencia en atención al huésped. Habilidades de programación y reparación de computadoras.</h4>
-<!--		FOTO DE PERFIL 		-->
-	<img id="profile-picture" src="assets/img/Profile_pictureCV.jpg" alt="Profile picture">
-<!--		LENGUAGE			-->
-<section class="section-box" id="languages">
-  <h2 data-i18n="languagesTitle">Idiomas</h2>
+		<div class="language">
+			<span data-i18n="langFrench">Francés</span>
+			<div class="bar"><div class="progress" style="width: 4%;"></div></div>
+		</div>
 
-  <div class="language">
-    <span data-i18n="langSpanish">Español</span>
-    <div class="bar">
-      <div class="progress" style="width: 100%;"></div>
-    </div>
-  </div>
+		<div class="language">
+			<span data-i18n="langHebrew">Hebreo</span>
+			<div class="bar"><div class="progress" style="width: 0.5%;"></div></div>
+		</div>
 
-  <div class="language">
-    <span data-i18n="langEnglish">English</span>
-    <div class="bar">
-      <div class="progress" style="width: 63%;"></div>
-    </div>
-  </div>
-  
-  <div class="language">
-    <span data-i18n="langItalian">Italiano</span>
-    <div class="bar">
-      <div class="progress" style="width: 9%;"></div>
-    </div>
-  </div>
-  
-  <div class="language">
-    <span data-i18n="langPortuguese">Portugués</span>
-    <div class="bar">
-      <div class="progress" style="width: 2%;"></div>
-    </div>
-  </div>
-  
-  <div class="language">
-    <span data-i18n="langGerman">Alemán</span>
-    <div class="bar">
-      <div class="progress" style="width: 1%;"></div>
-    </div>
-  </div>
-  
-  <div class="language">
-    <span data-i18n="langFrench">Francés</span>
-    <div class="bar">
-      <div class="progress" style="width: 4%;"></div>
-    </div>
-  </div>
-  
-  <div class="language">
-    <span data-i18n="langHebrew">Hebreo</span>
-    <div class="bar">
-      <div class="progress" style="width: 0.5%;"></div>
-    </div>
-  </div>
+		<div class="language">
+			<span data-i18n="langJapanese">日本語</span>
+			<div class="bar"><div class="progress" style="width: 9%;"></div></div>
+		</div>
+		</section>
 
-  <div class="language">
-    <span data-i18n="langJapanese">日本語</span>
-    <div class="bar">
-      <div class="progress" style="width: 9%;"></div>
-    </div>
-  </div>
-</section>
+		<!-- PROYECTOS -->
+		<section class="section-box" id="projects">
+			<h2 data-i18n="proyects">Proyectos</h2>
+			<ul>
+				<li><a data-i18n="proyect1" href="https://dontrevisiol.github.io/registroDeCaja" target="_blank" rel="noopener">Registro de movimientos de caja para hotel</a></li>
+				<li><a data-i18n="proyect2" href="https://dontrevisiol.github.io/memorama" target="_blank" rel="noopener">Memorama Japonés</a></li>
+				<li><a data-i18n="proyect3" href="https://dontrevisiol.github.io/centro-vida" target="_blank" rel="noopener">Centro de vida</a></li>
+				<li><a data-i18n="proyect4" href="https://dontrevisiol.github.io/piterparque" target="_blank" rel="noopener">Sitio web de Piter Parque</a></li>
+			</ul>
+		</section>
 
-<!--		PROYECTOS			-->
-<section class="section-box" id="projects">
+		<!-- LOGROS -->
+		<section class="section-box" id="achievements">
+			<h2 data-i18n="achievementsTitle">Logros</h2>
 
-	<h1 data-i18n="proyects">Proyectos: </h1>
-	<ul>
-		<li>
-			<a data-i18n="proyect1" href="https://dontrevisiol.github.io/registroDeCaja" target="_blank">Registro de movimientos de caja para hotel</a>
-		</li>
-		<li>
-			<a data-i18n="proyect2" href="https://dontrevisiol.github.io/memorama" target="_blank">Memorama Japonés</a>
-		</li>
-		<li>
-			<a data-i18n="proyect3" href="https://dontrevisiol.github.io/centro-vida" target="_blank">Centro de vida</a>
-		</li>
-		<li>
-			<a data-i18n="proyect4" href="https://dontrevisiol.github.io/piterparque" target="_blank">Sitio web de Piter Parque</a>
-		</li>
-	</ul>
-</section>
-<!--		LOGROS				-->
-<section class="section-box" id="achievements">
-  <h2 data-i18n="achievementsTitle">Logros</h2>
-  <div class="certificate">
-	<h3 data-i18n="achievement1">Perfiles LinkedIn - LINKEDIN</h3>
-	<div class="frame">
-    <div class="nail"></div>
-    <img src="assets/img/certificates/cert1.png" alt="Certificado">
-    </div>
-
-  <div class="cert-buttons">
-    <button class="toggle-cert">
-      Ver certificado
-    </button>
-
-    <a href="assets/pdf/cert1.pdf" 
-       download 
-       class="download-cert" 
-       data-i18n="downloadCertificate">
-       Descargar
-    </a>
-  </div>
-</div>
-
-<div class="certificate">
-  <h3 data-i18n="achievement2">JavaScript avanzado - SOLOLEARN</h3>
-
-  <div class="frame">
-    <div class="nail"></div>
-    <img src="assets/img/certificates/cert2.png" alt="Certificado">
-  </div>
-
-  <div class="cert-buttons">
-    <button class="toggle-cert">
-      Ver certificado
-    </button>
-
-    <a href="assets/pdf/cert2.pdf" 
-       download 
-       class="download-cert" 
-       data-i18n="downloadCertificate">
-       Descargar
-    </a>
-  </div>
-</div>
-
-<div class="certificate">
-  <h3 data-i18n="achievement3">HTML avanzado - SOLOLEARN</h3>
-
-  <div class="frame">
-    <div class="nail"></div>
-    <img src="assets/img/certificates/cert3.png" alt="Certificado">
-  </div>
-
-  <div class="cert-buttons">
-    <button class="toggle-cert">
-      Ver certificado
-    </button>
-
-    <a href="assets/pdf/cert3.pdf" 
-       download 
-       class="download-cert" 
-       data-i18n="downloadCertificate">
-       Descargar
-    </a>
-  </div>
-</div>
-
-  
-</section>
-
-
-<!--		HERRAMIENTAS 		-->	
-<section class="section-box" id="tools">
-	<h1 data-i18n="skills">Herramientas: </h1>
-
-	<ul class="tools">
-		<li>Windows</li>
-		<li>Linux</li>
-		<li>Android</li>
-		<li>Booking</li>
-		<li>Airbnb</li>
-		<li>Sony Vegas Pro</li>
-		<li>Adobe Premiere</li>
-		<li>Microsoft Office</li>
-		<li>LibreOffice</li>
-		<li>GIMP</li>
-		<li>FL Studio</li>
-		<li>LMMS</li>
-		<li>Mozilla Firefox</li>
-		<li>HTML</li>
-		<li>CSS</li>
-		<li>JavaScript</li>
-		<li>Python</li>
-	</ul>	
-</section>
-<!--		SOBRE MÍ		-->
-<section class="section-box" id="about">
-	<h1 data-i18n="about">Sobre mí </h1>
-	<h3 data-i18n="me">No sé que decir</h3>
-</section>
-
-<!--		CONTACTO 		-->
-<section class="section-box" id="contact">
-	<h2 data-i18n="place">🗺️ Santa Cruz de La Sierra, Bolivia 🌎️</h2>
-	<a href="tel:+59167695949" target="_blank">
-		<h2 data-i18n="phone">📞 Llamame ahora +59167695949 🤙</h2>
-	</a>
-	<a href="mailto:valentin.trevi@gmail.com">
-		<h2 data-i18n="mail">📧 O si gustas, escribe a mi correo: valentin.trevi@gmail.com 📨</h2>
-	</a>
-</section>	
-<!--		FORMULARIO		-->
-	<h3 data-i18n="contact">Contacto</h3>
-		<form id="contact-form" action="https://formsubmit.co/valentin.trevi@gmail.com" method="POST" novalidate>
-			<div class="form-row">
-				<input type="text" name="name" data-i18n-placeholder="namePlaceholder" required>
+		<div class="certificate">
+			<h3 data-i18n="achievement1">Perfiles LinkedIn - LINKEDIN</h3>
+			<div class="frame">
+				<div class="nail"></div>
+				<img src="assets/img/certificates/cert1.png" alt="Certificado" data-i18n-alt="certificateAlt" loading="lazy">
 			</div>
-			<textarea name="message" data-i18n-placeholder="messagePlaceholder" required></textarea>
-			<!--	HONEYPOT ANTI-SPAM		-->
-			<input type="text" name="website" class="honeypot" autocomplete="off">
-			<button type="submit" id="submit-btn">
-				<span class="btn-text" data-i18n="sendMessage">Enviar mensaje</span>
-				<span class="spinner"></span>
-			</button>
-			<div id="form-status"></div>
-			<!-- Opcional: evitar captcha -->
-			<input type="hidden" name="_captcha" value="false">
-		</form>
-<!--		REDES SOCIALES 		-->
-	<div class="social-links">
-		<a class="social-link whatsapp" href="https://wa.link/4uxv4q" target="_blank" data-i18n-title="whatsappTitle">
-			<img src="assets/img/social/whatsapp.svg" alt="WhatsApp">
-		</a>
-		<a class="social-link linkedin" href="https://www.linkedin.com/in/valent%C3%ADn-trevisiol-montiel/" target="_blank" data-i18n-title="linkedinTitle">
-			<img src="assets/img/social/linkedin.svg" alt="LinkedIn">
-		</a>
-		<a class="social-link youtube" href="https://www.youtube.com/@ValentinTrevisiolMontiel" target="_blank" data-i18n-title="youtubeTitle">
-			<img src="assets/img/social/youtube.svg" alt="YouTube">
-		</a>
-		<a class="social-link facebook" href="https://www.facebook.com/valentin.trevisiol/" target="_blank" data-i18n-title="facebookTitle">
-			<img src="assets/img/social/facebook.svg" alt="Facebook">
-		</a>
-		<a class="social-link github" href="https://github.com/DonTrevisiol" target="_blank" data-i18n-title="githubTitle">
-			<img src="assets/img/social/github.svg" alt="GitHub">
-		</a>
-	</div>
-<!--		CONTADOR DE VISITAS 		-->
+			<div class="cert-buttons">
+				<button type="button" class="toggle-cert" aria-expanded="false">Ver certificado</button>
+				<a href="assets/pdf/cert1.pdf" download class="download-cert" data-i18n="downloadCertificate">Descargar</a>
+			</div>
+		</div>
+
+		<div class="certificate">
+			<h3 data-i18n="achievement2">JavaScript avanzado - SOLOLEARN</h3>
+			<div class="frame">
+				<div class="nail"></div>
+				<img src="assets/img/certificates/cert2.png" alt="Certificado" data-i18n-alt="certificateAlt" loading="lazy">
+			</div>
+			<div class="cert-buttons">
+				<button type="button" class="toggle-cert" aria-expanded="false">Ver certificado</button>
+				<a href="assets/pdf/cert2.pdf" download class="download-cert" data-i18n="downloadCertificate">Descargar</a>
+			</div>
+		</div>
+
+		<div class="certificate">
+			<h3 data-i18n="achievement3">HTML avanzado - SOLOLEARN</h3>
+			<div class="frame">
+				<div class="nail"></div>
+				<img src="assets/img/certificates/cert3.png" alt="Certificado" data-i18n-alt="certificateAlt" loading="lazy">
+			</div>
+			<div class="cert-buttons">
+				<button type="button" class="toggle-cert" aria-expanded="false">Ver certificado</button>
+				<a href="assets/pdf/cert3.pdf" download class="download-cert" data-i18n="downloadCertificate">Descargar</a>
+			</div>
+		</div>
+
+		<div class="certificate">
+			<h3 data-i18n="achievement4">Tecnología y aplicaciones de impresión 3D - Infórmate Academy</h3>
+			<div class="frame">
+				<div class="nail"></div>
+				<img src="assets/img/certificates/cert4.png" alt="Certificado" data-i18n-alt="certificateAlt" loading="lazy">
+			</div>
+			<div class="cert-buttons">
+				<button type="button" class="toggle-cert" aria-expanded="false">Ver certificado</button>
+				<a href="assets/pdf/cert4.pdf" download class="download-cert" data-i18n="downloadCertificate">Descargar</a>
+			</div>
+		</div>
+
+		<div class="certificate">
+			<h3 data-i18n="achievement5">Diseño de impresión y laminado con Ultimaker Cura - Infórmate Academy</h3>
+			<div class="frame">
+				<div class="nail"></div>
+				<img src="assets/img/certificates/cert5.png" alt="Certificado" data-i18n-alt="certificateAlt" loading="lazy">
+			</div>
+			<div class="cert-buttons">
+				<button type="button" class="toggle-cert" aria-expanded="false">Ver certificado</button>
+				<a href="assets/pdf/cert5.pdf" download class="download-cert" data-i18n="downloadCertificate">Descargar</a>
+			</div>
+		</div>
+
+		<div class="certificate">
+			<h3 data-i18n="achievement6">Mecánica y acabados de impresión 3D - Infórmate Academy</h3>
+			<div class="frame">
+				<div class="nail"></div>
+				<img src="assets/img/certificates/cert6.png" alt="Certificado" data-i18n-alt="certificateAlt" loading="lazy">
+			</div>
+			<div class="cert-buttons">
+				<button type="button" class="toggle-cert" aria-expanded="false">Ver certificado</button>
+				<a href="assets/pdf/cert6.pdf" download class="download-cert" data-i18n="downloadCertificate">Descargar</a>
+			</div>
+		</div>
+		</section>
+
+		<!-- HERRAMIENTAS -->
+		<section class="section-box" id="tools">
+			<h2 data-i18n="skills">Herramientas</h2>
+			<ul class="tools">
+			<li>Windows</li>
+			<li>Linux</li>
+			<li>Android</li>
+			<li>Booking</li>
+			<li>Airbnb</li>
+			<li>Sony Vegas Pro</li>
+			<li>Adobe Premiere</li>
+			<li>Microsoft Office</li>
+			<li>LibreOffice</li>
+			<li>GIMP</li>
+			<li>FL Studio</li>
+			<li>LMMS</li>
+			<li>Mozilla Firefox</li>
+			<li>HTML</li>
+			<li>CSS</li>
+			<li>JavaScript</li>
+			<li>Python</li>
+			</ul>
+		</section>
+
+		<!-- SOBRE MÍ -->
+		<section class="section-box" id="about">
+			<h2 data-i18n="about">Sobre mí</h2>
+			<h3 data-i18n="me">No sé qué decir</h3>
+		</section>
+
+		<!-- CONTACTO -->
+		<section class="section-box" id="contact">
+			<h2 data-i18n="contact">Contacto</h2>
+			<p class="contact-line" data-i18n="place">🗺️ Santa Cruz de La Sierra, Bolivia 🌎</p>
+			<p class="contact-line"><a href="tel:+59167695949" data-i18n="phone">📞 Llámame ahora +59167695949 🤙</a></p>
+			<p class="contact-line"><a href="mailto:valentin.trevi@gmail.com" data-i18n="mail">📧 O si gustas, escribe a mi correo: valentin.trevi@gmail.com 📨</a></p>
+
+			<form id="contact-form" action="https://formsubmit.co/valentin.trevi@gmail.com" method="POST" novalidate>
+				<input type="text" name="name" autocomplete="name" data-i18n-placeholder="namePlaceholder" data-i18n-aria="namePlaceholder" required>
+				<textarea name="message" data-i18n-placeholder="messagePlaceholder" data-i18n-aria="messagePlaceholder" required></textarea>
+				<!-- Anti-spam (campo oculto) -->
+				<input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+				<button type="submit" id="submit-btn">
+					<span class="btn-text" data-i18n="sendMessage">Enviar mensaje</span>
+					<span class="spinner"></span>
+				</button>
+				<div id="form-status" role="status" aria-live="polite"></div>
+				<input type="hidden" name="_captcha" value="false">
+			</form>
+
+			<!-- REDES SOCIALES -->
+			<div class="social-links">
+			<a class="social-link whatsapp" href="https://wa.link/4uxv4q" target="_blank" rel="noopener" data-i18n-title="whatsappTitle" data-i18n-aria="whatsappTitle" aria-label="WhatsApp">
+				<img src="assets/img/social/whatsapp.svg" alt="">
+			</a>
+			<a class="social-link linkedin" href="https://www.linkedin.com/in/valent%C3%ADn-trevisiol-montiel/" target="_blank" rel="noopener" data-i18n-title="linkedinTitle" data-i18n-aria="linkedinTitle" aria-label="LinkedIn">
+				<img src="assets/img/social/linkedin.svg" alt="">
+			</a>
+			<a class="social-link youtube" href="https://www.youtube.com/@ValentinTrevisiolMontiel" target="_blank" rel="noopener" data-i18n-title="youtubeTitle" data-i18n-aria="youtubeTitle" aria-label="YouTube">
+				<img src="assets/img/social/youtube.svg" alt="">
+			</a>
+			<a class="social-link facebook" href="https://www.facebook.com/valentin.trevisiol/" target="_blank" rel="noopener" data-i18n-title="facebookTitle" data-i18n-aria="facebookTitle" aria-label="Facebook">
+				<img src="assets/img/social/facebook.svg" alt="">
+			</a>
+			<a class="social-link github" href="https://github.com/DonTrevisiol" target="_blank" rel="noopener" data-i18n-title="githubTitle" data-i18n-aria="githubTitle" aria-label="GitHub">
+				<img src="assets/img/social/github.svg" alt="">
+			</a>
+			</div>
+		</section>
+	</main>
+
+	<!-- CONTADOR DE VISITAS -->
 	<div id="visit-counter">
 		<span data-i18n="visits">Visitas: </span>
 		<span id="gc-visits"></span>
 	</div>
-<!--SCRIPTS-->
+
+	<!-- SCRIPTS (el orden importa) -->
+	<script src="assets/js/config.js" defer></script>
+	<script src="assets/js/nav.js" defer></script>
+	<script src="assets/js/i18n.js" defer></script>
 	<script src="assets/js/theme.js" defer></script>
+	<script src="assets/js/cert.js" defer></script>
 	<script src="assets/js/form.js" defer></script>
-	<script src="assets/js/lang.js" defer></script>
 	<script src="assets/js/visits.js" defer></script>
 </body>
-
 </html>

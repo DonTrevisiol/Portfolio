@@ -1,14 +1,21 @@
 /*	social.css	*/
+/* Redes sociales */
 
-/*SOCIAL NETWORKS*/
 .social-links {
 	display: flex;
-	gap: 15px;
-	margin-top: 20px;
+	flex-wrap: wrap;
 	justify-content: center;
+	gap: 8px;
+	margin-top: 24px;
+}
+
+.social-link {
+	display: inline-flex;
+	padding: 8px; /* área táctil cómoda */
 }
 
 .social-link img {
+	display: block;
 	width: 28px;
 	height: 28px;
 	opacity: 0.85;
@@ -20,24 +27,36 @@
 	transform: scale(1.15);
 }
 
-/*cambios de color segun la red social*/
-/*WhatsApp*/
+/* Color de cada red al pasar el mouse */
 .social-link.whatsapp:hover img {
 	filter: invert(61%) sepia(94%) saturate(389%) hue-rotate(88deg);
 }
-/*LinkedIn:*/
 .social-link.linkedin:hover img {
 	filter: invert(32%) sepia(95%) saturate(749%) hue-rotate(183deg) brightness(92%) contrast(101%);
 }
-/*Facebook:*/
 .social-link.facebook:hover img {
 	filter: invert(38%) sepia(84%) saturate(421%) hue-rotate(183deg) brightness(96%) contrast(96%);
 }
-/*YouTube:*/
 .social-link.youtube:hover img {
 	filter: invert(19%) sepia(94%) saturate(7451%) hue-rotate(357deg) brightness(95%) contrast(118%);
 }
-/*GitHub:*/
 .social-link.github:hover img {
 	filter: invert(48%) sepia(13%) saturate(207%) hue-rotate(130deg) brightness(95%) contrast(80%);
+}
+
+/* Modo oscuro: los íconos (negros) se invierten */
+html.dark-mode .social-link img {
+	filter: invert(1) brightness(1.2);
+}
+html.dark-mode .social-link.linkedin:hover img {
+	filter: invert(32%) sepia(95%) saturate(749%) hue-rotate(183deg) brightness(110%) contrast(110%);
+}
+html.dark-mode .social-link.facebook:hover img {
+	filter: invert(38%) sepia(84%) saturate(421%) hue-rotate(183deg) brightness(115%) contrast(110%);
+}
+html.dark-mode .social-link.youtube:hover img {
+	filter: invert(19%) sepia(94%) saturate(7451%) hue-rotate(357deg) brightness(120%) contrast(120%);
+}
+html.dark-mode .social-link.github:hover img {
+	filter: invert(48%) sepia(13%) saturate(3207%) hue-rotate(130deg) brightness(95%) contrast(80%);
 }

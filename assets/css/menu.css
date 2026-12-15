@@ -1,0 +1,134 @@
+/*	assets/css/menu.css	*/
+/* Botón de inicio + menú desplegable "En lo que me quiero convertir" */
+
+.nav-left {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+/* Ícono de casa */
+.nav-home {
+	display: inline-flex;
+	align-items: center;
+	color: #1f3c88;
+	line-height: 0;
+}
+
+.nav-home svg {
+	width: 28px;
+	height: 28px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+/* Botón con tu nombre */
+.roles-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background: none;
+	border: none;
+	padding: 6px 0;
+	font: inherit;
+	color: #1f3c88;
+	text-align: left;
+}
+
+.roles-caret {
+	font-size: 14px;
+	transition: transform 0.2s ease;
+}
+
+.roles-toggle[aria-expanded="true"] .roles-caret {
+	transform: rotate(180deg);
+}
+
+/* Menú */
+.roles-menu {
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 30px;
+	margin-top: 6px;
+	width: max-content;
+	min-width: 260px;
+	max-width: calc(100vw - 20px);
+	max-height: calc(100vh - 110px);
+	overflow-y: auto;
+	padding: 8px;
+	text-align: left;
+	background-color: #ffffff;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+	z-index: 2000;
+}
+
+.roles-menu.open {
+	display: block;
+}
+
+.roles-menu-title {
+	padding: 8px 12px 6px;
+	font-weight: bold;
+	font-size: 15px;
+	color: #F4A020;
+}
+
+.roles-menu a {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-height: 44px; /* cómodo para el dedo */
+	padding: 8px 12px;
+	box-sizing: border-box;
+	border-radius: 6px;
+	font-size: 17px;
+	color: #333;
+	text-decoration: none;
+}
+
+.roles-menu a:hover,
+.roles-menu a:focus-visible,
+.roles-menu a[aria-current="page"] {
+	background-color: #f2f2f2;
+}
+
+.roles-menu a[aria-current="page"] {
+	font-weight: bold;
+}
+
+/* Modo oscuro */
+html.dark-mode body .roles-toggle {
+	color: #90caf9;
+}
+
+html.dark-mode body .roles-menu {
+	background-color: #1e1e1e;
+	border-color: #333;
+}
+
+html.dark-mode body .roles-menu a {
+	color: #eaeaea;
+}
+
+html.dark-mode body .roles-menu a:hover,
+html.dark-mode body .roles-menu a:focus-visible,
+html.dark-mode body .roles-menu a[aria-current="page"] {
+	background-color: #333;
+}
+
+/* Celulares y tablets: el menú ocupa casi todo el ancho */
+@media (max-width: 768px) {
+	.roles-menu {
+		left: 10px;
+		right: 10px;
+		width: auto;
+		min-width: 0;
+		max-width: none;
+	}
+}

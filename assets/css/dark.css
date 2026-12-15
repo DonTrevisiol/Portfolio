@@ -1,152 +1,23 @@
-/* MODO OSCURO */
-html.dark-mode,
-html.dark-mode body {
-	background-color: #121212;
-	color: #eaeaea;
-}
+/*	dark.css	*/
+/* Modo oscuro: solo cambia los colores definidos en style.css */
 
-html.dark-mode body h2 {
-	color: #90caf9;
-}
-html.dark-mode body h3 {
-	color: #90caf9;
-}
+html.dark-mode {
+	color-scheme: dark;
 
-/* Navbar */
-html.dark-mode body .navbar {
-  background-color: #1e1e1e;
-  border-bottom: 1px solid #333;
-}
-
-html.dark-mode body .nav-name {
-  color: #90caf9;
-}
-
-html.dark-mode body .nav-right button,
-html.dark-mode body .nav-right a {
-  color: #eaeaea;
-}
-/* Dark mode LOGROS */
-.dark-mode .frame {
-  background: linear-gradient(
-    45deg,
-    #5c3a1a,
-    #7a4a25,
-    #4b2e14
-  );
-  border-color: #3a1f0f;
-}
-
-.dark-mode .frame iframe {
-  background: #222;
-  border-color: #ddd;
-}
-
-
-/* Botón CV */
-html.dark-mode body .btn-cv {
-  border-color: #90caf9;
-}
-
-html.dark-mode body .btn-cv:hover {
-  background-color: #90caf9;
-  color: #121212;
-}
-
-/* Secciones */
-html.dark-mode body section {
-  background-color: #1e1e1e;
-}
-
-/* Links */
-html.dark-mode body a {
-  color: #90caf9;
-}
-
-html.dark-mode body .lang-menu {
-  background-color: #1e1e1e;
-  border-color: #333;
-}
-
-html.dark-mode body .lang-menu button:hover {
-  background-color: #333;
+	--bg: #121212;
+	--surface: #1e1e1e;
+	--text: #eaeaea;
+	--heading: #90caf9;
+	--link: #90caf9;
+	--ink: #f0f0f0;
+	--line: #333333;
+	--hover-bg: #333333;
+	--field-bg: #2b2b2b;
+	--bar-bg: #333333;
+	--bar-fill: #81c784;
+	--nav-shadow: rgba(0, 0, 0, 0.5);
 }
 
 html.dark-mode #profile-picture {
-	border: 3px solid #F4A020
-}
-
-/*Visit's counter:*/
-html.dark-mode #visit-counter {
-	background: rgba(255,255,255,0.12);
-	color: #fff;
-}
-.dark-mode .selection-box {
-	border: 3px solid #ffffff;
-	background-color: #111;
-	box-shadow: 6px 6px 0px #ffffff;
-}
-.dark-mode .selection-box:hover {
-	box-shadow: 10px 10px 0 #ffffff;
-}
-
-/* Modo oscuro LOGROS */
-.dark-mode .btn-achievement {
-  background: #90caf9;
-  color: #121212;
-}
-
-.dark-mode .btn-achievement:hover {
-  background: #6faed6;
-}
-
-/* Dark mode IDIOMAS */
-.dark-mode .bar {
-  background: #333;
-  border-color: #fff;
-}
-
-.dark-mode .progress {
-  background: #81c784;
-}
-/* Dark mode */
-.dark-mode .frame {
-  background: #321005;
-  border-color: #4c0000;
-  box-shadow: 8px 8px 0 #000;
-}
-
-.dark-mode .frame img {
-  border-color: #000;
-}
-
-.dark-mode .toggle-cert,
-.dark-mode .download-cert {
-  background: #111;
-  color: #fff;
-  border-color: #fff;
-  box-shadow: 4px 4px 0 #fff;
-}
-/*Social networks:*/
-/*	*/
-html.dark-mode body .social-link img {
-	filter: invert(1) brightness(1.2);
-}
-
-/*cambios de color segun la red social*/
-/*LinkedIn:*/
-html.dark-mode body .social-link.linkedin:hover img {
-	filter: invert(32%) sepia(95%) saturate(749%) hue-rotate(183deg) brightness(110%) contrast(110%);
-}
-/*Facebook:*/
-html.dark-mode body .social-link.facebook:hover img {
-	filter: invert(38%) sepia(84%) saturate(421%) hue-rotate(183deg) brightness(115%) contrast(110%);
-}
-/*YouTube:*/
-html.dark-mode body .social-link.youtube:hover img {
-	filter: invert(19%) sepia(94%) saturate(7451%) hue-rotate(357deg) brightness(120%) contrast(120%);
-}
-/*GitHub:*/
-html.dark-mode body .social-link.github:hover img {
-	filter: invert(48%) sepia(13%) saturate(3207%) hue-rotate(130deg) brightness(95%) contrast(80%);
+	border-color: var(--accent);
 }
