@@ -4,6 +4,42 @@
 		"en": ""
 	},
 	"contenido": [
+		{ 
+			"url": "https://www.tiktok.com/@sr.trevi/video/7625209428152962324", 
+			"titulo": { 
+				"es": "Discurso 1", 
+				"en": "Speech 1",
+				"fr": "Discours 1",
+				"it": "Discorso 1",
+				"de": "Rede 1",
+				"il": "1 נאום",
+				"pt": "Discurso 1",
+				"jp": "スピーチ1" 
+			}},
+		{ 
+			"url": "https://www.tiktok.com/@sr.trevi/video/7626163558593662229", 
+			"titulo": { 
+				"es": "Discurso 2", 
+				"en": "Speech 2",
+				"fr": "Discours 2",
+				"it": "Discorso 2",
+				"de": "Rede 2",
+				"il": "2 נאום",
+				"pt": "Discurso 2",
+				"jp": "スピーチ2" 
+			}},
+		{ 
+			"url": "https://www.tiktok.com/@sr.trevi/video/7626992117059046677", 
+			"titulo": { 
+				"es": "Discurso 3", 
+				"en": "Speech 3",
+				"fr": "Discours 3",
+				"it": "Discorso 3",
+				"de": "Rede 3",
+				"il": "3 נאום",
+				"pt": "Discurso 3",
+				"jp": "スピーチ3"  
+			}},
 		{
 			"_Documento": 1,
 			"url": "https://docs.google.com/document/d/1LRdiPx1eOTzLR-IEmkx00dS1xiv3iMQkRPKf6qzlLLI/edit?usp=drive_link",

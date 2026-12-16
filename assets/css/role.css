@@ -64,18 +64,26 @@
 	font-size: 0.9rem;
 }
 
+/* Enlace de respaldo bajo los videos de TikTok, Facebook e Instagram */
+.media-link {
+	display: inline-block;
+	margin-top: 4px;
+	font-size: 0.85rem;
+}
+
 /* Videos verticales (TikTok, reels, Shorts) */
 .videos figure.vertical {
 	flex: 0 1 325px;
 	max-width: 325px;
 }
 
-.videos figure.vertical iframe {
+.videos figure.vertical iframe,
+.videos figure.vertical video {
 	aspect-ratio: 9 / 16;
 }
 
-.videos figure.tiktok iframe {
-	aspect-ratio: 325 / 738;
+.videos figure.vertical video {
+	object-fit: contain;
 }
 
 /* Instagram (va después de "vertical" para que esta medida tenga prioridad) */
@@ -137,4 +145,31 @@
 .empty {
 	margin: 0 auto;
 	opacity: 0.7;
+}
+
+/* ===== Aviso para ti (solo se ve en localhost) ===== */
+.dev-warning {
+	margin: 0 0 24px;
+	padding: 12px 16px;
+	font-size: 0.9rem;
+	text-align: start;
+	color: #5c4400;
+	background: #fff3cd;
+	border: 2px solid #e0a800;
+	border-radius: 8px;
+}
+
+.dev-warning ul {
+	margin: 8px 0 0;
+	padding-inline-start: 20px;
+	list-style: disc;
+}
+
+.dev-warning code {
+	overflow-wrap: anywhere;
+}
+
+html.dark-mode .dev-warning {
+	color: #ffe08a;
+	background: #3a2e00;
 }
